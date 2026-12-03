@@ -1,0 +1,6 @@
+interface:
+  display_name: "编辑图片方法一"
+  short_description: "一次调用完成降噪、去背景杂人杂物与专业人像三个阶段，每张原图交付三版"
+  default_prompt: "使用 $photo-method-one 按方法一处理所附照片，每张原图保留三个阶段结果。"
+policy:
+  allow_implicit_invocation: true
